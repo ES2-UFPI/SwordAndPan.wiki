@@ -1,0 +1,11 @@
+Bem-vindo à Wiki de SwordAndPan, seu guia completo sobre a implementação deste jogo de gerenciamento de taverna e aventura na torre.
+# Equipe
+
+* ERYCK KAWÃ PEREIRA TORRES - [EryckKawa](https://github.com/EryckKawa)
+* WESLEY DE SOUSA COUTINHO - [sousaawesley](https://github.com/sousaawesley)
+* CLAUDIO MARCIO DE OLIVEIRA LEAL FILHO - [marcio-leal](https://github.com/marcio-leal)
+* FELIPE HOLANDA AGUIAR DE CARVALHO - [WhityWolf](https://github.com/WhityWolf)
+
+# Documentos do Projeto
+* [GDD](https://docs.google.com/document/d/1zehhNnT-9XypmZwHtJZ0U11eoLzdr_sEmuCtFY7s69A/edit?usp=sharing)
+* Arquitetura do Projeto
