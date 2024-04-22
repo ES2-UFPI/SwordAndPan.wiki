@@ -7,5 +7,5 @@ Bem-vindo à Wiki de SwordAndPan, seu guia completo sobre a implementação dest
 * FELIPE HOLANDA AGUIAR DE CARVALHO - [WhityWolf](https://github.com/WhityWolf)
 
 # Documentos do Projeto
-* [GDD](https://docs.google.com/document/d/1zehhNnT-9XypmZwHtJZ0U11eoLzdr_sEmuCtFY7s69A/edit?usp=sharing)
+* [GDD - Game Design Document](https://docs.google.com/document/d/1zehhNnT-9XypmZwHtJZ0U11eoLzdr_sEmuCtFY7s69A/edit?usp=sharing)
 * Arquitetura do Projeto
