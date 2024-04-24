@@ -1,4 +1,5 @@
-![Módulos drawio](https://github.com/ES2-UFPI/SwordAndPan/assets/108641644/0d605a80-525d-46a0-b04a-d202e032347d)c
+![Módulos drawio](https://github.com/ES2-UFPI/SwordAndPan/assets/108641644/0d605a80-525d-46a0-b04a-d202e032347d)
+
 Camada gráfica:
 Nessa camada ficam todos os efeitos responsáveis por mostrar para o usuário o que está acontecendo no jogo. Inclui-se qualquer ação que deva decorrer uma mudança de estado mas não ações que por exemplo mudem apenas uma variável no código (ex: ao obter um item, não será mandado um sinal para esta camada).
 
