@@ -1,10 +1,10 @@
 ![Módulos drawio](https://github.com/ES2-UFPI/SwordAndPan/assets/108641644/0d605a80-525d-46a0-b04a-d202e032347d)
 
 Camada gráfica:
-Nessa camada ficam todos os efeitos responsáveis por mostrar para o usuário o que está acontecendo no jogo. Inclui-se qualquer ação que deva decorrer uma mudança de estado mas não ações que por exemplo mudem apenas uma variável no código (ex: ao obter um item, não será mandado um sinal para esta camada).
+Esta camada abrange todos os elementos visuais e efeitos que apresentam ao usuário o que está ocorrendo no jogo. Inclui-se aqui qualquer ação que resulte em uma mudança perceptível no estado do jogo, excluindo ações que apenas alteram variáveis no código (por exemplo, ao adquirir um item, não ocorre uma comunicação direta com esta camada).
 
-Camada lógica: 
-Nessa camada é que ocorrem as interações entre os objetos do jogo. Por exemplo, uma classe Jogador ficaria nessa camada, e seus métodos interagiriam com outros objetos dessa camada.
+Camada lógica:
+Nesta camada, ocorrem as interações entre os objetos do jogo. Por exemplo, a classe Jogador estaria localizada nesta camada, e seus métodos interagiriam com outros objetos dentro dessa mesma camada.
 
 Camada de dados:
-Nessa camada ficam salvas as informações que não estão armazenadas nos objetos, como por exemplo, número de horas jogadas, ou que são carregadas através de um arquivo de salvamento. Elas serão passadas para a camada lógica conforme forem necessárias.
+Nesta camada, são armazenadas as informações que não estão diretamente associadas aos objetos, como o número de horas jogadas, ou que são carregadas a partir de um arquivo de salvamento. Essas informações são então transmitidas para a camada lógica conforme necessário.
