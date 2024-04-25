@@ -8,5 +8,7 @@ Bem-vindo à Wiki de SwordAndPan, seu guia completo sobre a implementação dest
 
 # Documentos do Projeto
 * [GDD - Game Design Document](https://docs.google.com/document/d/1zehhNnT-9XypmZwHtJZ0U11eoLzdr_sEmuCtFY7s69A/edit?usp=sharing)
-* [Arquitetura: Definição Tecnológica](https://github.com/ES2-UFPI/SwordAndPan/wiki/Arquitetura:-Defini%C3%A7%C3%A3o-Tecnol%C3%B3gica)
 * [Arquitetura: Visão Geral](https://github.com/ES2-UFPI/SwordAndPan/wiki/Arquitetura:-Vis%C3%A3o-Geral)
+* [Arquitetura: Detalhamento dos Módulos](https://github.com/ES2-UFPI/SwordAndPan/wiki/Arquitetura:-Detalhamento-dos-M%C3%B3dulos)
+* [Arquitetura: Diagrama de Implantação](https://github.com/ES2-UFPI/SwordAndPan/wiki/Arquitetura:-Diagrama-de-Implanta%C3%A7%C3%A3o)
+* [Arquitetura: Definição Tecnológica](https://github.com/ES2-UFPI/SwordAndPan/wiki/Arquitetura:-Defini%C3%A7%C3%A3o-Tecnol%C3%B3gica)
