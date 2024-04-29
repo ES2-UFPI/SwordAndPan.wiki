@@ -16,7 +16,7 @@ No Unity Hub, vá para a aba "Projects" e clique em "New" para criar um novo pro
 
 ### Videoaulas
 
-- [Vídeo Tutorial: Configuração do Ambiente de Trabalho Unity](link_para_o_video)
+- [Vídeo Tutorial: Configuração do Ambiente de Trabalho Unity](https://www.youtube.com/watch?v=XwFTAnuvIiY&ab_channel=EryckKaw%C3%A3PereiraTorres)
 ### Referências Adicionais
 
 - [Documentação Unity](https://docs.unity3d.com/Manual/index.html)
