@@ -4,7 +4,7 @@ Este tutorial fornecerá instruções passo a passo sobre como configurar o ambi
 
 ### 1. Instalação do Unity Hub
 
-O Unity Hub é uma ferramenta essencial para gerenciar suas instalações do Unity e projetos. Baixe e instale o Unity Hub a partir do [site oficial da Unity](https://unity.com/).
+O Unity Hub é uma ferramenta essencial para gerenciar suas instalações do Unity e projetos, ele organiza os projetos e versões da Unity. Baixe e instale o Unity Hub a partir do [site oficial da Unity](https://unity.com/).
 
 ### 2. Instalação do Unity
 
