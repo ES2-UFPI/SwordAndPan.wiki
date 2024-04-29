@@ -4,7 +4,7 @@
 
 ### View
 
-![ClassView](https://drive.google.com/file/d/1J8Ge8hterYxSaLyV9phLJbeYiZ-AkpdY/view?usp=sharing)
+![ClassView](https://github.com/ES2-UFPI/SwordAndPan/blob/main/ClassView.png)
 
 A interface `IObserver` define um método `update(data: Any)`, que será chamado pelo sujeito observado para notificar os observadores sobre mudanças.
 
