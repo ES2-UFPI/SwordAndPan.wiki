@@ -12,3 +12,4 @@ Bem-vindo à Wiki de SwordAndPan, seu guia completo sobre a implementação dest
 * [Arquitetura: Detalhamento dos Módulos](https://github.com/ES2-UFPI/SwordAndPan/wiki/Arquitetura:-Detalhamento-dos-M%C3%B3dulos)
 * [Arquitetura: Diagrama de Implantação](https://github.com/ES2-UFPI/SwordAndPan/wiki/Arquitetura:-Diagrama-de-Implanta%C3%A7%C3%A3o)
 * [Arquitetura: Definição Tecnológica](https://github.com/ES2-UFPI/SwordAndPan/wiki/Arquitetura:-Defini%C3%A7%C3%A3o-Tecnol%C3%B3gica)
+* [Tutoriais](https://github.com/ES2-UFPI/SwordAndPan/wiki/Tutoriais)
