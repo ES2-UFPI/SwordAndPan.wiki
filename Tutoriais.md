@@ -49,4 +49,5 @@ No Unity, abra o projeto que deseja trabalhar. Clique com o botão direito no di
 
 Esse tutorial vai ensinar a usar as funções básicas do Editor da Unity, e assume que o Unity Hub está instalado e funcionando corretamente, com uma conta.
 
+### Tutorial
 - [Vídeo Tutorial: Como usar o Editor da Unity](https://www.youtube.com/watch?v=6xyppq0JU9Y)
