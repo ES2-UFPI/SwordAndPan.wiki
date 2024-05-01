@@ -45,7 +45,7 @@ No Unity, abra o projeto que deseja trabalhar. Clique com o botão direito no di
 ### Videoaulas
 - [Vídeo Tutorial: Integração do Visual Studio Code com Unity](https://drive.google.com/file/d/1lM0Ujri98bBZifwaKgwM9o7x0_Koueww/view)
 
-# How-to Básico de uso do Unity
+# How-to Básico de uso do Editor da Unity
 
 Esse tutorial vai ensinar a usar as funções básicas do Editor da Unity, e assume que o Unity Hub está instalado e funcionando corretamente, com uma conta.
 
