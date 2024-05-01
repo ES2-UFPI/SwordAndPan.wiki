@@ -4,7 +4,7 @@
 
 ### View
 
-![ClassView](https://github.com/ES2-UFPI/SwordAndPan/blob/main/ClassView.png)
+![ClassView](https://github.com/ES2-UFPI/SwordAndPan/blob/main/ArquivosGitHub/ClassView.png)
 
 A interface `IObserver` define um método `update(data: Any)`, que será chamado pelo sujeito observado para notificar os observadores sobre mudanças.
 
@@ -22,7 +22,7 @@ As relações entre `GameView` e as classes concretas indicam que o `GameView` c
 
 ### Controller
 
-![ClassControler](https://github.com/ES2-UFPI/SwordAndPan/blob/main/ClassControler.png)
+![ClassControler](https://github.com/ES2-UFPI/SwordAndPan/blob/main/ArquivosGitHub/ClassControler.png)
 
 A classe `GameController` é marcada como Singleton com um atributo estático `_instance` para armazenar a única instância e um método estático `get_instance()` para obtê-la.
 
@@ -32,7 +32,7 @@ A relação entre `GameController` e outros controladores é representada como c
 
 ### Model
 
-![ClassModel](https://github.com/ES2-UFPI/SwordAndPan/blob/main/ClassModel.png)
+![ClassModel](https://github.com/ES2-UFPI/SwordAndPan/blob/main/ArquivosGitHub/ClassModel.png)
 
 A classe `GameModel` tem uma relação de composição com `Character` (porque a existência de jogadores é parte essencial do modelo) e com `Level` (representando a composição de níveis). 
 
@@ -46,7 +46,7 @@ A classe `Inventory` tem uma relação de composição com `Item`, mostrando que
 
 ### View
 
-![SequenceView](https://github.com/ES2-UFPI/SwordAndPan/blob/main/SequenceView.png)
+![SequenceView](https://github.com/ES2-UFPI/SwordAndPan/blob/main/ArquivosGitHub/SequenceView.png)
 
 - O Usuário clica em um Botão na interface do jogo.
 - O Botão envia um evento de clique para o ManipuladorEntrada.
@@ -56,7 +56,7 @@ A classe `Inventory` tem uma relação de composição com `Item`, mostrando que
 
 ### Controller
 
-![SequenceController](https://github.com/ES2-UFPI/SwordAndPan/blob/main/SequenceController.png)
+![SequenceController](https://github.com/ES2-UFPI/SwordAndPan/blob/main/ArquivosGitHub/SequenceController.png)
 
 - O ControladorJogo emite um comando ao ControladorPersonagem para que um jogador realize um ataque.
 - O ControladorPersonagem interage com o ControladorCombate para realizar a ação de ataque.
@@ -67,7 +67,7 @@ A classe `Inventory` tem uma relação de composição com `Item`, mostrando que
 
 ### Model
 
-![SequenceModel](https://github.com/ES2-UFPI/SwordAndPan/blob/main/SequenceModel.png)
+![SequenceModel](https://github.com/ES2-UFPI/SwordAndPan/blob/main/ArquivosGitHub/SequenceModel.png)
 
 - O ModeloJogo adiciona um jogador (Personagem) ao jogo e um item ao nível (Nível).
 - O jogador (Personagem) interage com o nível para coletar um item.
