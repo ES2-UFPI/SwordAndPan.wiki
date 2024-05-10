@@ -35,6 +35,10 @@
 
 | Membro         | Desempenho                             | Avaliação |
 |----------------|----------------------------------------|-----------|
+| Desenvolvedor e Avaliador | [Eryck Kawã](https://github.com/EryckKawa) |
+| Desenvolvedor e Avaliador | [Felipe Holanda](https://github.com/WhityWolf) |
+| Desenvolvedor e Avaliador | [Wesley Coutinho](https://github.com/sousaawesley)|
+| Desenvolvedor e Avaliador | [Cláudio Márcio](https://github.com/marcio-leal)|
 
 
 ## Sprint Review
