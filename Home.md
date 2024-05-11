@@ -9,7 +9,7 @@ Bem-vindo à Wiki de SwordAndPan, seu guia completo sobre a implementação dest
 # Documentos do Projeto
 * [GDD - Game Design Document](https://docs.google.com/document/d/1zehhNnT-9XypmZwHtJZ0U11eoLzdr_sEmuCtFY7s69A/edit?usp=sharing)
 * [Tutoriais](https://github.com/ES2-UFPI/SwordAndPan/wiki/Tutoriais)
-* [Product Backlog](https://docs.google.com/spreadsheets/d/15j2IFVmDcKwfwv60vpMqwwtY4_MTbc7bdsC4H6Dhu4A/edit?usp=sharing)
+* [Product Backlog](https://docs.google.com/spreadsheets/d/1Cn8jnXh1IzpgWHZyEtYalVeZZBprFQCeTpsGrbbg0DM/)
 
 # Arquitetura do Projeto
 * [Arquitetura: Visão Geral](https://github.com/ES2-UFPI/SwordAndPan/wiki/Arquitetura:-Vis%C3%A3o-Geral)
