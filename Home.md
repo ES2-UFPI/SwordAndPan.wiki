@@ -1,5 +1,5 @@
 Bem-vindo à Wiki de SwordAndPan, seu guia completo sobre a implementação deste jogo de gerenciamento de taverna e aventura na torre.
-Versão da Unity: 2022.3.22f1
+* Versão da Unity: 2022.3.22f1
 # Equipe
 
 * ERYCK KAWÃ PEREIRA TORRES - [EryckKawa](https://github.com/EryckKawa)
