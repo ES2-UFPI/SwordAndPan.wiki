@@ -20,7 +20,7 @@
 
 | Papel                 | Nome           |
 |-----------------------|----------------|
-| Desenvolvedor e Avaliador | [Eryck Kawã](https://github.com/EryckKawa) |
+| Dono do produto, Desenvolvedor e Avaliador | [Eryck Kawã](https://github.com/EryckKawa) |
 | Desenvolvedor e Avaliador | [Felipe Holanda](https://github.com/WhityWolf) |
 | Desenvolvedor e Avaliador | [Wesley Coutinho](https://github.com/sousaawesley)|
 | Desenvolvedor e Avaliador | [Cláudio Márcio](https://github.com/marcio-leal)|
@@ -29,11 +29,11 @@
 
 | Backlog Item                      | Atividade                                                                                   | Issues | Pontos | Responsável | Finalizada |
 |-----------------------------------|---------------------------------------------------------------------------------------------|--------|--------|-------------|------------|
-| Implementação da câmera principal | Implementar e testar a visão principal do jogo                                              |        | 2      |  [Eryck Kawã](https://github.com/EryckKawa)  [Wesley Coutinho](https://github.com/sousaawesley)        |      &#9744;      |
-| Movimento do Personagem           | Permitir que o jogador mova o personagem para cima, baixo, esquerda, direita e diagonais.   |        | 3      |  [Eryck Kawã](https://github.com/EryckKawa)           |     &#9744;       |
-| Sistema de Colisão                | Desenvolver um sistema de colisão básico para evitar que o personagem atravesse obstáculos. |        | 8      |   [Eryck Kawã](https://github.com/EryckKawa)    [Wesley Coutinho](https://github.com/sousaawesley)      |     &#9744;       |
-| Interagir com Objetos             | Implementar a capacidade do jogador interagir com objetos no ambiente do jogo.              |        | 13     |  [Eryck Kawã](https://github.com/EryckKawa)    [Cláudio Márcio](https://github.com/marcio-leal)       |      &#9744;      |
-| Gerar modelos 3D do Player.       | Criar e modelar o personagem jogável (Player).                                              |        | 13     |   [Felipe Holanda](https://github.com/WhityWolf)          |       &#9744;     |
+| #8 Implementação da câmera principal | Implementar e testar a visão principal do jogo                                              |        | 2      |  [Eryck Kawã](https://github.com/EryckKawa)  [Wesley Coutinho](https://github.com/sousaawesley)        |      &#9744;      |
+| #4 Movimento do Personagem           | Permitir que o jogador mova o personagem para cima, baixo, esquerda, direita e diagonais.   |        | 3      |  [Eryck Kawã](https://github.com/EryckKawa)           |     &#9744;       |
+| #6 Sistema de Colisão                | Desenvolver um sistema de colisão básico para evitar que o personagem atravesse obstáculos. |        | 8      |   [Eryck Kawã](https://github.com/EryckKawa)    [Wesley Coutinho](https://github.com/sousaawesley)      |     &#9744;       |
+| #5 Interagir com Objetos             | Implementar a capacidade do jogador interagir com objetos no ambiente do jogo.              |        | 13     |  [Eryck Kawã](https://github.com/EryckKawa)    [Cláudio Márcio](https://github.com/marcio-leal)       |      &#9744;      |
+| #15 Gerar modelos 3D do Player.       | Criar e modelar o personagem jogável (Player).                                              |        | 13     |   [Felipe Holanda](https://github.com/WhityWolf)          |       &#9744;     |
 
 
 
@@ -41,7 +41,7 @@
 
 | Membro         | Desempenho                             | Avaliação |
 |----------------|----------------------------------------|-----------|
-| Lider do projeto e Avaliador | [Eryck Kawã](https://github.com/EryckKawa) |
+| Dono do produto, Desenvolvedor e Avaliador | [Eryck Kawã](https://github.com/EryckKawa) |
 | Desenvolvedor e Avaliador | [Felipe Holanda](https://github.com/WhityWolf) |
 | Desenvolvedor e Avaliador | [Wesley Coutinho](https://github.com/sousaawesley)|
 | Desenvolvedor e Avaliador | [Cláudio Márcio](https://github.com/marcio-leal)|
