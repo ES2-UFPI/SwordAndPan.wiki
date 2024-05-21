@@ -12,7 +12,7 @@
 |----------------------|-----------|
 | Data de Início       | 14/05/2024|
 | Data de Término      | 28/05/2024|
-| Total de Pontos      | 41 |
+| Total de Pontos      | 47 |
 | Duração              | 14 Dias|
 | Líder                | [Eryck Kawã](https://github.com/EryckKawa)|
 
@@ -31,9 +31,10 @@
 |-----------------------------------|---------------------------------------------------------------------------------------------|--------|--------|-------------|------------|
 | #8 Implementação da câmera principal | Implementar e testar a visão principal do jogo                                              | [#3](https://github.com/ES2-UFPI/SwordAndPan/issues/3)       | 2      |  [Eryck Kawã](https://github.com/EryckKawa)        |      &#9745;     |
 | #4 Movimento do Personagem           | Permitir que o jogador mova o personagem para cima, baixo, esquerda, direita e diagonais.   |  [#4](https://github.com/ES2-UFPI/SwordAndPan/issues/4)      | 3      |  [Eryck Kawã](https://github.com/EryckKawa) , [Felipe Holanda](https://github.com/WhityWolf)          |    &#9745;      |
-| #6 Sistema de Colisão                | Desenvolver um sistema de colisão básico para evitar que o personagem atravesse obstáculos. |   [#5](https://github.com/ES2-UFPI/SwordAndPan/issues/5)     | 8      |   [Eryck Kawã](https://github.com/EryckKawa), [Wesley Coutinho](https://github.com/sousaawesley)      |     &#9744;       |
-| #5 Interagir com Objetos             | Implementar a capacidade do jogador interagir com objetos no ambiente do jogo.              |   [#6](https://github.com/ES2-UFPI/SwordAndPan/issues/6)     | 13     |  [Eryck Kawã](https://github.com/EryckKawa), [Cláudio Márcio](https://github.com/marcio-leal)       |      &#9744;      |
-| #15 Gerar modelos 3D do Player.       | Criar e modelar o personagem jogável (Player).                                              |   [#7](https://github.com/ES2-UFPI/SwordAndPan/issues/7)     | 13     |   [Wesley Coutinho](https://github.com/sousaawesley)          |       &#9744;     |
+| #6 Sistema de Colisão                | Desenvolver um sistema de colisão básico para evitar que o personagem atravesse obstáculos. |   [#5](https://github.com/ES2-UFPI/SwordAndPan/issues/5)     | 8      |   [Eryck Kawã](https://github.com/EryckKawa), [Wesley Coutinho](https://github.com/sousaawesley)      |     &#9745;       |
+| #5 Interagir com Objetos             | Implementar a capacidade do jogador interagir com objetos no ambiente do jogo.              |   [#6](https://github.com/ES2-UFPI/SwordAndPan/issues/6)     | 13     |  [Eryck Kawã](https://github.com/EryckKawa), [Cláudio Márcio](https://github.com/marcio-leal)       |      &#9745;      |
+| #15 Gerar modelos 3D do Player     | Criar e modelar o personagem jogável (Player).                                              |   [#7](https://github.com/ES2-UFPI/SwordAndPan/issues/7)     | 13     |   [Wesley Coutinho](https://github.com/sousaawesley)          |       &#9744;     |
+| #1 Implementação Inicial do Ambiente da Torre      | Permitir que os jogadores explorem os andares da torre                                              |   [#12](https://github.com/ES2-UFPI/SwordAndPan/issues/12)     | 8  |   [Eryck Kawã](https://github.com/EryckKawa) , [Felipe Holanda](https://github.com/WhityWolf)           |       &#9744;     |
 
 
 
