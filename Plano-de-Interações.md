@@ -42,10 +42,10 @@
 
 | Membro         | Desempenho                             | Avaliação |
 |----------------|----------------------------------------|-----------|
-| Dono do produto, Desenvolvedor e Avaliador | [Eryck Kawã](https://github.com/EryckKawa) |
-| Desenvolvedor e Avaliador | [Felipe Holanda](https://github.com/WhityWolf) |
-| Desenvolvedor e Avaliador | [Wesley Coutinho](https://github.com/sousaawesley)|
-| Desenvolvedor e Avaliador | [Cláudio Márcio](https://github.com/marcio-leal)|
+| [Eryck Kawã](https://github.com/EryckKawa) | Executou com êxito suas atividades e auxiliou nas outras atividades.
+| [Felipe Holanda](https://github.com/WhityWolf) | 
+| [Wesley Coutinho](https://github.com/sousaawesley)|
+| [Cláudio Márcio](https://github.com/marcio-leal)|
 
 
 ## Sprint Review
