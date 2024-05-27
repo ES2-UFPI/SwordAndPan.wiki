@@ -42,10 +42,10 @@
 
 | Membro         | Desempenho                             | Avaliação |
 |----------------|----------------------------------------|-----------|
-| [Eryck Kawã](https://github.com/EryckKawa) | Executou com êxito suas atividades e auxiliou nas outras atividades.
-| [Felipe Holanda](https://github.com/WhityWolf) | 
-| [Wesley Coutinho](https://github.com/sousaawesley)|
-| [Cláudio Márcio](https://github.com/marcio-leal)|
+| [Eryck Kawã](https://github.com/EryckKawa) | Executou com êxito suas atividades e auxiliou nas outras atividades. | 1.8
+| [Felipe Holanda](https://github.com/WhityWolf) | Executou suas atividades | 0.9 
+| [Wesley Coutinho](https://github.com/sousaawesley)| Executou suas atividades com muita demora | 0.8
+| [Cláudio Márcio](https://github.com/marcio-leal)| Executou parcialmente suas atividades | 0.6
 
 
 ## Sprint Review
