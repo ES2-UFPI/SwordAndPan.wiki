@@ -62,6 +62,8 @@
 - Interagir com Objetos.
 - Gerar modelos 3D do Player.
 - Implementação Inicial do Ambiente da Torre.
+- Criação do Modelo 3D das Armas.
+- Implementado animações básicas ao Player.
 
 ## Sprint Retrospective
 
