@@ -2,7 +2,7 @@
 
 | Data       | Versão | Descrição                                      | Ator          |
 |------------|--------|------------------------------------------------|---------------|
-| 13/05/2024 | 0.1    | Sprint 1: Planejamento | [Eryck Kawã](https://github.com/EryckKawa) |
+| 13/05/2024 | 0.1    | Sprint 1: Planejamento                         | [Eryck Kawã](https://github.com/EryckKawa) |
 
 # 1ª Iteração
 
@@ -12,8 +12,8 @@
 |----------------------|-----------|
 | Data de Início       | 14/05/2024|
 | Data de Término      | 28/05/2024|
-| Total de Pontos      | 47 |
-| Duração              | 14 Dias|
+| Total de Pontos      | 47        |
+| Duração              | 14 Dias   |
 | Líder                | [Eryck Kawã](https://github.com/EryckKawa)|
 
 ## Papéis
@@ -30,34 +30,46 @@
 | Backlog Item                      | Atividade                                                                                   | Issues | Pontos | Responsável | Finalizada |
 |-----------------------------------|---------------------------------------------------------------------------------------------|--------|--------|-------------|------------|
 | #8 Implementação da câmera principal | Implementar e testar a visão principal do jogo                                              | [#3](https://github.com/ES2-UFPI/SwordAndPan/issues/3)       | 2      |  [Eryck Kawã](https://github.com/EryckKawa)        |      &#9745;     |
-| #4 Movimento do Personagem           | Permitir que o jogador mova o personagem para cima, baixo, esquerda, direita e diagonais.   |  [#4](https://github.com/ES2-UFPI/SwordAndPan/issues/4)      | 3      |  [Eryck Kawã](https://github.com/EryckKawa) , [Felipe Holanda](https://github.com/WhityWolf)          |    &#9745;      |
+| #4 Movimento do Personagem           | Permitir que o jogador mova o personagem para cima, baixo, esquerda, direita e diagonais.   |  [#4](https://github.com/ES2-UFPI/SwordAndPan/issues/4)      | 3      |  [Eryck Kawã](https://github.com/EryckKawa), [Felipe Holanda](https://github.com/WhityWolf)          |    &#9745;      |
 | #6 Sistema de Colisão                | Desenvolver um sistema de colisão básico para evitar que o personagem atravesse obstáculos. |   [#5](https://github.com/ES2-UFPI/SwordAndPan/issues/5)     | 8      |   [Eryck Kawã](https://github.com/EryckKawa)      |     &#9745;       |
 | #5 Interagir com Objetos             | Implementar a capacidade do jogador interagir com objetos no ambiente do jogo.              |   [#6](https://github.com/ES2-UFPI/SwordAndPan/issues/6)     | 13     |  [Eryck Kawã](https://github.com/EryckKawa), [Cláudio Márcio](https://github.com/marcio-leal)       |      &#9745;      |
 | #15 Gerar modelos 3D do Player     | Criar e modelar o personagem jogável (Player).                                              |   [#7](https://github.com/ES2-UFPI/SwordAndPan/issues/7)     | 13     |   [Wesley Coutinho](https://github.com/sousaawesley)          |       &#9745;     |
-| #1 Implementação Inicial do Ambiente da Torre      | Permitir que os jogadores explorem os andares da torre                                              |   [#12](https://github.com/ES2-UFPI/SwordAndPan/issues/12)     | 8  |   [Eryck Kawã](https://github.com/EryckKawa) , [Felipe Holanda](https://github.com/WhityWolf)           |       &#9745;     |
-
-
+| #1 Implementação Inicial do Ambiente da Torre      | Permitir que os jogadores explorem os andares da torre                                              |   [#12](https://github.com/ES2-UFPI/SwordAndPan/issues/12)     | 8  |   [Eryck Kawã](https://github.com/EryckKawa), [Felipe Holanda](https://github.com/WhityWolf)           |       &#9745;     |
 
 ## Avaliação do Desempenho
 
 | Membro         | Desempenho                             | Avaliação |
 |----------------|----------------------------------------|-----------|
-| [Eryck Kawã](https://github.com/EryckKawa) | Executou com êxito suas atividades e auxiliou nas outras atividades. | 1.8
-| [Felipe Holanda](https://github.com/WhityWolf) | Executou suas atividades | 0.9 
-| [Wesley Coutinho](https://github.com/sousaawesley)| Executou suas atividades com muita demora | 0.8
-| [Cláudio Márcio](https://github.com/marcio-leal)| Executou parcialmente suas atividades | 0.6
-
+| [Eryck Kawã](https://github.com/EryckKawa) | Executou com êxito suas atividades e auxiliou nas outras atividades. | 1.8 |
+| [Felipe Holanda](https://github.com/WhityWolf) | Executou suas atividades | 0.9 |
+| [Wesley Coutinho](https://github.com/sousaawesley)| Executou suas atividades com muita demora | 0.8 |
+| [Cláudio Márcio](https://github.com/marcio-leal)| Executou parcialmente suas atividades | 0.6 |
 
 ## Sprint Review
 
 ### Planejado
+- Implementação da câmera principal.
+- Movimento do Personagem.
+- Sistema de Colisão.
+- Interagir com Objetos.
+- Gerar modelos 3D do Player.
+- Implementação Inicial do Ambiente da Torre.
 
 ### Implementado
+- Implementação da câmera principal.
+- Movimento do Personagem.
+- Sistema de Colisão.
+- Interagir com Objetos.
+- Gerar modelos 3D do Player.
+- Implementação Inicial do Ambiente da Torre.
 
 ## Sprint Retrospective
 
 ### Problemas
-
+- Wesley Coutinho teve atrasos significativos na execução de suas atividades.
+- Cláudio Márcio não conseguiu concluir totalmente suas tarefas atribuídas.
 
 ### Ações
-
+- Realizar reuniões diárias mais focadas para identificar e resolver bloqueios de forma mais eficaz.
+- Propor treinamentos ou suporte adicional para os membros que estão com dificuldades para cumprir suas tarefas.
+- Melhorar a comunicação entre a equipe para garantir que todos os problemas sejam discutidos e resolvidos prontamente.
