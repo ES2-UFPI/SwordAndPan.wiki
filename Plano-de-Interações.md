@@ -3,8 +3,6 @@
 | Data       | Versão | Descrição                                      | Ator          |
 |------------|--------|------------------------------------------------|---------------|
 | 13/05/2024 | 0.1    | Sprint 1: Planejamento                         | [Eryck Kawã](https://github.com/EryckKawa) |
-| 30/05/2024 | 0.2    | Sprint 1: Avaliação de Desempenho                       | [Eryck Kawã](https://github.com/EryckKawa) |
-| 06/06/2024 | 0.3    | Sprint 1: Planejamento                         | [Eryck Kawã](https://github.com/EryckKawa) |
 
 # 1ª Iteração
 
@@ -79,28 +77,34 @@
 - Melhorar a comunicação entre a equipe para garantir que todos os problemas sejam discutidos e resolvidos prontamente.
 
 # 2ª Iteração
-
 ## Informações do Sprint
 
 | Descrição            | Valor     |
 |----------------------|-----------|
-| Data de Início       | ??/06/2024|
-| Data de Término      | ??/06/2024|
-| Total de Pontos      | ??        |
-| Duração              | ?? Dias   |
-| Líder                | [Cláudio Márcio](https://github.com/marcio-leal)|
+| Data de Início       | ?/06/2024|
+| Data de Término      | ?+14/05/2024|
+| Total de Pontos      | 59        |
+| Duração              | 14 Dias   |
+| Líder                | [Cláudio Márcio](https://github.com/marcio-LEAL)|
 
 ## Papéis
 
 | Papel                 | Nome           |
 |-----------------------|----------------|
-| Dono do produto, Desenvolvedor e Avaliador | [Eryck Kawã](https://github.com/EryckKawa) |
+| Dono do produto, Desenvolvedor e Avaliador | [Cláudio Márcio](https://github.com/marcio-leal) |
 | Desenvolvedor e Avaliador | [Felipe Holanda](https://github.com/WhityWolf) |
 | Desenvolvedor e Avaliador | [Wesley Coutinho](https://github.com/sousaawesley)|
-| Desenvolvedor e Avaliador | [Cláudio Márcio](https://github.com/marcio-leal)|
+| Desenvolvedor e Avaliador | [Eryck Kawã](https://github.com/EryckKawa)|
 
 ## História Planejada do Sprint
 
 | Backlog Item                      | Atividade                                                                                   | Issues | Pontos | Responsável | Finalizada |
 |-----------------------------------|---------------------------------------------------------------------------------------------|--------|--------|-------------|------------|
-| #18 Sistema de Combate | Implementar mecânicas de combate baseadas em habilidades e uso de utensílios de cozinha.                                              | [#28](https://github.com/ES2-UFPI/SwordAndPan/issues/28), [#29](https://github.com/ES2-UFPI/SwordAndPan/issues/29), [#30](https://github.com/ES2-UFPI/SwordAndPan/issues/30), [#31](https://github.com/ES2-UFPI/SwordAndPan/issues/31)| 21   |  [Eryck Kawã](https://github.com/EryckKawa)        |      &#9744;     |
+| #8 Mecânicas de Combate | Implementar mecânicas de combate baseadas em habilidades e uso de utensílios de cozinha.                                              |        | 21      |  [Eryck Kawã](https://github.com/EryckKawa)        |      &#9745;     |
+| #4 Implementar IA dos Inimigos           | Implementar IA dos inimigos combate durante a exploração da torre.   |        | 8      |  [Felipe Holanda](https://github.com/WhityWolf)          |    &#9745;      |
+| #6 Coleta de Ingredientes                | Permitir que os jogadores coletem ingredientes raros durante a exploração da torre. |        | 3      |   [Cláudio Márcio](https://github.com/marcio-leal)      |     &#9745;       |
+| #5 Sistema de Inventário             | Criar um sistema de inventário que permita aos jogadores armazenar e gerenciar itens coletados durante o jogo.              |        | 8     |[Cláudio Márcio](https://github.com/marcio-leal)       |      &#9745;      |
+| #15 Interface de Gerenciamento de Inventário     | Criar uma interface para os jogadores visualizarem e gerenciarem os itens coletados.                                              |        | 8     |  [Cláudio Márcio](https://github.com/marcio-leal)          |       &#9745;     |
+| #1 Implementação Inicial do Ambiente da Taverna      | Implementação básica do ambiente da taverna.                                              |        | 8  |   [Felipe Holanda](https://github.com/WhityWolf)           |       &#9745;     |
+| #1 Armazenamento de Ingredientes      |Permitir que os jogadores armazenem ingredientes na taverna.                                              |        | 3  |   [Cláudio Márcio](https://github.com/marcio-leal)          |       &#9745;     |
+
