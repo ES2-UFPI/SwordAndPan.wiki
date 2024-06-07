@@ -3,6 +3,8 @@
 | Data       | Versão | Descrição                                      | Ator          |
 |------------|--------|------------------------------------------------|---------------|
 | 13/05/2024 | 0.1    | Sprint 1: Planejamento                         | [Eryck Kawã](https://github.com/EryckKawa) |
+| 30/05/2024 | 0.2    | Sprint 1: Avaliação de Desempenho                       | [Eryck Kawã](https://github.com/EryckKawa) |
+| 06/06/2024 | 0.3    | Sprint 1: Planejamento                         | [Eryck Kawã](https://github.com/EryckKawa) |
 
 # 1ª Iteração
 
@@ -75,3 +77,30 @@
 - Realizar reuniões diárias mais focadas para identificar e resolver bloqueios de forma mais eficaz.
 - Propor treinamentos ou suporte adicional para os membros que estão com dificuldades para cumprir suas tarefas.
 - Melhorar a comunicação entre a equipe para garantir que todos os problemas sejam discutidos e resolvidos prontamente.
+
+# 2ª Iteração
+
+## Informações do Sprint
+
+| Descrição            | Valor     |
+|----------------------|-----------|
+| Data de Início       | ??/06/2024|
+| Data de Término      | ??/06/2024|
+| Total de Pontos      | ??        |
+| Duração              | ?? Dias   |
+| Líder                | [Cláudio Márcio](https://github.com/marcio-leal)|
+
+## Papéis
+
+| Papel                 | Nome           |
+|-----------------------|----------------|
+| Dono do produto, Desenvolvedor e Avaliador | [Eryck Kawã](https://github.com/EryckKawa) |
+| Desenvolvedor e Avaliador | [Felipe Holanda](https://github.com/WhityWolf) |
+| Desenvolvedor e Avaliador | [Wesley Coutinho](https://github.com/sousaawesley)|
+| Desenvolvedor e Avaliador | [Cláudio Márcio](https://github.com/marcio-leal)|
+
+## História Planejada do Sprint
+
+| Backlog Item                      | Atividade                                                                                   | Issues | Pontos | Responsável | Finalizada |
+|-----------------------------------|---------------------------------------------------------------------------------------------|--------|--------|-------------|------------|
+| #8 Sistema de Combate | Implementar mecânicas de combate baseadas em habilidades e uso de utensílios de cozinha.                                              | [#28](https://github.com/ES2-UFPI/SwordAndPan/issues/28), [#29](https://github.com/ES2-UFPI/SwordAndPan/issues/29), [#30](https://github.com/ES2-UFPI/SwordAndPan/issues/30), [#31](https://github.com/ES2-UFPI/SwordAndPan/issues/31)| 21   |  [Eryck Kawã](https://github.com/EryckKawa)        |      &#9744;     |
