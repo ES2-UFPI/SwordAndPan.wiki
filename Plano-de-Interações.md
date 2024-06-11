@@ -2,8 +2,8 @@
 
 | Data       | Versão | Descrição                                      | Ator          |
 |------------|--------|------------------------------------------------|---------------|
-| 13/05/2024 | 0.1    | Sprint 1: Planejamento                         | [Eryck Kawã](https://github.com/EryckKawa) |
-| 11/06/2024 | 0.2    | Sprint 2: Planejamento                         | [Cláudio Márcio](https://github.com/marcio-leal) |
+| 13/05/2024 | 0.1    | [Sprint 1: Planejamento](https://github.com/ES2-UFPI/SwordAndPan/wiki/Plano-de-Intera%C3%A7%C3%B5es#1%C2%AA-itera%C3%A7%C3%A3o)                         | [Eryck Kawã](https://github.com/EryckKawa) |
+| 11/06/2024 | 0.2    | [Sprint 2: Planejamento](https://github.com/ES2-UFPI/SwordAndPan/wiki/Plano-de-Intera%C3%A7%C3%B5es#1%C2%AA-itera%C3%A7%C3%A3o)                         | [Cláudio Márcio](https://github.com/marcio-leal) |
 
 # 1ª Iteração
 
