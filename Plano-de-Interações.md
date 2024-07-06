@@ -82,8 +82,8 @@
 
 | Descrição            | Valor     |
 |----------------------|-----------|
-| Data de Início       | 11/06/2024|
-| Data de Término      | 25/05/2024|
+| Data de Início       | 09/07/2024|
+| Data de Término      | 23/07/2024|
 | Total de Pontos      | 59        |
 | Duração              | 14 Dias   |
 | Líder                | [Cláudio Márcio](https://github.com/marcio-LEAL)|
@@ -101,9 +101,9 @@
 
 | Backlog Item                      | Atividade                                                                                   | Issues | Pontos | Responsável | Finalizada |
 |-----------------------------------|---------------------------------------------------------------------------------------------|--------|--------|-------------|------------|
-| #8 Mecânicas de Combate | Implementar mecânicas de combate baseadas em habilidades e uso de utensílios de cozinha.                                              |   [#28]( https://github.com/ES2-UFPI/SwordAndPan/issues/28),[#29]( https://github.com/ES2-UFPI/SwordAndPan/issues/29), [#30]( https://github.com/ES2-UFPI/SwordAndPan/issues/30),[#31]( https://github.com/ES2-UFPI/SwordAndPan/issues/31)     | 21      |  [Eryck Kawã](https://github.com/EryckKawa)        |      &#9744;     |
+| #8 Mecânicas de Combate | Implementar mecânicas de combate baseadas em habilidades e uso de utensílios de cozinha.                                              |   [#30]( https://github.com/ES2-UFPI/SwordAndPan/issues/30),[#31]( https://github.com/ES2-UFPI/SwordAndPan/issues/31)     | 21      |  [Eryck Kawã](https://github.com/EryckKawa)        |      &#9744;     |
 | #4 Implementar IA dos Inimigos           | Implementar IA dos inimigos combate durante a exploração da torre.   |  [#32]( https://github.com/ES2-UFPI/SwordAndPan/issues/32), [#33]( https://github.com/ES2-UFPI/SwordAndPan/issues/33) | 8      |  [Felipe Holanda](https://github.com/WhityWolf)          |    &#9744;      |
-| #6 Coleta de Ingredientes                | Permitir que os jogadores coletem ingredientes raros durante a exploração da torre. |   [#33]( https://github.com/ES2-UFPI/SwordAndPan/issues/33)      | 3      |   [Cláudio Márcio](https://github.com/marcio-leal)      |     &#9744;       |
+| #6 Coleta de Ingredientes                | Permitir que os jogadores coletem ingredientes raros durante a exploração da torre. |   [#34]( https://github.com/ES2-UFPI/SwordAndPan/issues/34)      | 3      |   [Cláudio Márcio](https://github.com/marcio-leal)      |     &#9744;       |
 | #5 Sistema de Inventário             | Criar um sistema de inventário que permita aos jogadores armazenar e gerenciar itens coletados durante o jogo.              |     [#35]( https://github.com/ES2-UFPI/SwordAndPan/issues/35)    | 8     |[Cláudio Márcio](https://github.com/marcio-leal)       |      &#9744;      |
 | #15 Interface de Gerenciamento de Inventário     | Criar uma interface para os jogadores visualizarem e gerenciarem os itens coletados.                                              |    [#36]( https://github.com/ES2-UFPI/SwordAndPan/issues/36)    | 8     |  [Cláudio Márcio](https://github.com/marcio-leal)          |       &#9744;     |
 | #22 Implementação Inicial do Ambiente da Taverna      | Implementação básica do ambiente da taverna.                                              |     [#37]( https://github.com/ES2-UFPI/SwordAndPan/issues/37)   | 8  |   [Felipe Holanda](https://github.com/WhityWolf)           |       &#9744;     |
