@@ -114,7 +114,7 @@
 |----------------------|-----------|-----------|-----------|
 | Cláudio Márcio       | Desenvolveu o sistema de inventário, especificamente as partes lógicas.| Nenhuma | 1 |
 | Eryck Kawa           | Implementou a parte de Sistema de Dano, parte do ambiente da taverna, avatar do player e ofereceu ajuda aos outros membros| Nenhuma | 1,3 |
-| Felipe Holanda       | Criou parte do ambiente da torre.|  Nenhuma |0,7   | 
+| Felipe Holanda       | Criou parte do ambiente da torre.| Sistema de AI |0,7   | 
 | Wesley Coutinho      | Grande parte do desenvolvimento do sistema de inventário   | Nenhuma | 1 |
 
 
