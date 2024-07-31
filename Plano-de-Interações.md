@@ -116,4 +116,11 @@
 |Felipe Holanda|Criou parte do ambiente da torre.| 0,7 |
 |Wesley Coutinho|Grande parte do desenvolvimento do sistema de inventário | 1 |
 
+
+|Sprint Review 2|
+|-----------|---------|---------|
+|||
+|||
+|||
+|||
 Planejado: 
