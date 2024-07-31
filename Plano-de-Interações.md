@@ -139,3 +139,35 @@
 - Implementação Inicial do Ambiente da Taverna: Implementação básica do ambiente da taverna
 - Armazenamento de Ingredientes: Permitir que os jogadores armazenem ingredientes na taverna.
 
+# 1ª Iteração
+
+## Informações do Sprint
+
+| Descrição            | Valor     |
+|----------------------|-----------|
+| Data de Início       | 01/08/2024|
+| Data de Término      | 08/08/2024|
+| Total de Pontos      | 47        |
+| Duração              | 7 Dias   |
+| Líder                | [Felipe Holanda](https://github.com/WhityWolf)|
+
+## Papéis
+
+| Papel                 | Nome           |
+|-----------------------|----------------|
+| Desenvolvedor e Avaliador | [Eryck Kawã](https://github.com/EryckKawa) |
+| Desenvolvedor e Avaliador | [Felipe Holanda](https://github.com/WhityWolf) |
+| Desenvolvedor e Avaliador | [Wesley Coutinho](https://github.com/sousaawesley)|
+| Desenvolvedor e Avaliador | [Cláudio Márcio](https://github.com/marcio-leal)|
+
+## História Planejada do Sprint
+
+| Backlog Item                      | Atividade                                                                                   | Issues | Pontos | Responsável | Finalizada |
+|-----------------------------------|---------------------------------------------------------------------------------------------|--------|--------|-------------|------------|
+| #8 Implementação da câmera principal | Implementar e testar a visão principal do jogo                                              | [#3](https://github.com/ES2-UFPI/SwordAndPan/issues/3)       | 2      |  [Eryck Kawã](https://github.com/EryckKawa)        |      &#9745;     |
+| #4 Movimento do Personagem           | Permitir que o jogador mova o personagem para cima, baixo, esquerda, direita e diagonais.   |  [#4](https://github.com/ES2-UFPI/SwordAndPan/issues/4)      | 3      |  [Eryck Kawã](https://github.com/EryckKawa), [Felipe Holanda](https://github.com/WhityWolf)          |    &#9745;      |
+| #6 Sistema de Colisão                | Desenvolver um sistema de colisão básico para evitar que o personagem atravesse obstáculos. |   [#5](https://github.com/ES2-UFPI/SwordAndPan/issues/5)     | 8      |   [Eryck Kawã](https://github.com/EryckKawa)      |     &#9745;       |
+| #5 Interagir com Objetos             | Implementar a capacidade do jogador interagir com objetos no ambiente do jogo.              |   [#6](https://github.com/ES2-UFPI/SwordAndPan/issues/6)     | 13     |  [Eryck Kawã](https://github.com/EryckKawa), [Cláudio Márcio](https://github.com/marcio-leal)       |      &#9745;      |
+| #15 Gerar modelos 3D do Player     | Criar e modelar o personagem jogável (Player).                                              |   [#7](https://github.com/ES2-UFPI/SwordAndPan/issues/7)     | 13     |   [Wesley Coutinho](https://github.com/sousaawesley)          |       &#9745;     |
+| #1 Implementação Inicial do Ambiente da Torre      | Permitir que os jogadores explorem os andares da torre                                              |   [#12](https://github.com/ES2-UFPI/SwordAndPan/issues/12)     | 8  |   [Eryck Kawã](https://github.com/EryckKawa), [Felipe Holanda](https://github.com/WhityWolf)           |       &#9745;     |
+
