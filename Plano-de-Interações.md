@@ -109,22 +109,13 @@
 | #22 Implementação Inicial do Ambiente da Taverna      | Implementação básica do ambiente da taverna.                                              |     [#37]( https://github.com/ES2-UFPI/SwordAndPan/issues/37)   | 8  |   [Felipe Holanda](https://github.com/WhityWolf)           |       &#9745;     |
 | #9 Armazenamento de Ingredientes      |Permitir que os jogadores armazenem ingredientes na taverna.                                              |     [#34]( https://github.com/ES2-UFPI/SwordAndPan/issues/34)   | 3  |   [Cláudio Márcio](https://github.com/marcio-leal)          |       &#9745;     |
 
-|Sprint Review 2|
-|-----------|---------|---------|
-|Cláudio Márcio|Desenvolveu o sistema de inventário, especificamente as partes lógicas.| 1 |
-|Eryck Kawa|Implementou a parte de Sistema de Dano, parte do ambiente da taverna, e avatar do player. | 1,3 |
-|Felipe Holanda|Criou parte do ambiente da torre.| 0,7 |
-|Wesley Coutinho|Grande parte do desenvolvimento do sistema de inventário | 1 |
+
+| Nome            | Atividades implementadas     |  Atividades não implementadas | Pontuação  |
+|----------------------|-----------|-----------|-----------|
+| Cláudio Márcio       | Desenvolveu o sistema de inventário, especificamente as partes lógicas.| Nenhuma | 1 |
+| Eryck Kawa           | Implementou a parte de Sistema de Dano, parte do ambiente da taverna, avatar do player e ofereceu ajuda aos outros membros| Nenhuma | 1,3 |
+| Felipe Holanda       | Criou parte do ambiente da torre.|  Nenhuma |0,7   | 
+| Wesley Coutinho      | Grande parte do desenvolvimento do sistema de inventário   | Nenhuma | 1 |
 
 
 
-| Sprint Review |
-| Nome            | Atividades implementadas     |  Pontuação  |
-|----------------------|-----------|-----------|
-| Cláudio Márcio       | Desenvolveu o sistema de inventário, especificamente as partes lógicas.| 1 |
-| Eryck Kawa           | Implementou a parte de Sistema de Dano, parte do ambiente da taverna, e avatar do player.| 1,3 |
-| Felipe Holanda       | Criou parte do ambiente da torre.|  0,7   | 
-| Wesley Coutinho      | Grande parte do desenvolvimento do sistema de inventário   | 1 |
-
-
-Planejado: 
