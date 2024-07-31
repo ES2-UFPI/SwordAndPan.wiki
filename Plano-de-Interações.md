@@ -111,7 +111,9 @@
 
 |Sprint Review 2|
 |-----------|---------|
-|Cláudio Márcio|Desenvolveu o sistema de inventário, especificamente as partes lógicas|1|
-|Eryck Kawa|Implementou a parte de Sistema de Dano, parte do ambiente da taverna, e avatar do player.|1,3|
-|Felipe Holanda|Criou parte do ambiente da torre.|0,7|
-|Wesley Coutinho|Grande parte do desenvolvimento do sistema de inventário |1|
+|Cláudio Márcio|Desenvolveu o sistema de inventário, especificamente as partes lógicas.| 1 |
+|Eryck Kawa|Implementou a parte de Sistema de Dano, parte do ambiente da taverna, e avatar do player. | 1,3 |
+|Felipe Holanda|Criou parte do ambiente da torre.| 0,7 |
+|Wesley Coutinho|Grande parte do desenvolvimento do sistema de inventário | 1 |
+
+Planejado: 
