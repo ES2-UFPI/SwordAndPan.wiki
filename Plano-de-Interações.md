@@ -109,6 +109,7 @@
 | #22 Implementação Inicial do Ambiente da Taverna      | Implementação básica do ambiente da taverna.                                              |     [#37]( https://github.com/ES2-UFPI/SwordAndPan/issues/37)   | 8  |   [Felipe Holanda](https://github.com/WhityWolf)           |       &#9745;     |
 | #9 Armazenamento de Ingredientes      |Permitir que os jogadores armazenem ingredientes na taverna.                                              |     [#34]( https://github.com/ES2-UFPI/SwordAndPan/issues/34)   | 3  |   [Cláudio Márcio](https://github.com/marcio-leal)          |       &#9745;     |
 
+## Avaliação do Desempenho
 
 | Nome            | Atividades implementadas     |  Atividades não implementadas | Pontuação  |
 |----------------------|-----------|-----------|-----------|
@@ -117,5 +118,24 @@
 | Felipe Holanda       | Criou parte do ambiente da torre.| Sistema de AI |0,7   | 
 | Wesley Coutinho      | Grande parte do desenvolvimento do sistema de inventário   | Nenhuma | 1 |
 
+## Sprint Review
 
+### Planejado
+
+- Mecânicas de Combate: Implementar mecânicas de combate baseadas em habilidades e uso de utensílios de cozinha.
+- Coleta de Ingredientes: Permitir que os jogadores coletem ingredientes raros durante a exploração da torre.
+- Sistema de Inventário: Criar um sistema de inventário que permita aos jogadores armazenar e gerenciar itens coletados durante o jogo. 
+- Interface de Gerenciamento de Inventário: Criar uma interface para os jogadores visualizarem e gerenciarem os itens coletados. 
+- Implementação Inicial do Ambiente da Taverna: Implementação básica do ambiente da taverna.
+- Armazenamento de Ingredientes: Permitir que os jogadores armazenem ingredientes na taverna.
+- Implementar IA dos Inimigos: Implementar IA dos inimigos durante a exploração da torre.
+
+### Implementado
+
+- Mecânicas de Combate: Implementar mecânicas de combate baseadas em habilidades e uso de utensílios de cozinha. 
+- Coleta de Ingredientes: Permitir que os jogadores coletem ingredientes raros durante a exploração da torre. 
+- Sistema de Inventário: Criar um sistema de inventário que permita aos jogadores armazenar e gerenciar itens coletados durante o jogo. 
+- Interface de Gerenciamento de Inventário: Criar uma interface para os jogadores visualizarem e gerenciarem os itens coletados.
+- Implementação Inicial do Ambiente da Taverna: Implementação básica do ambiente da taverna
+- Armazenamento de Ingredientes: Permitir que os jogadores armazenem ingredientes na taverna.
 
