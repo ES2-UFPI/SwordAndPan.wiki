@@ -114,4 +114,4 @@
 |Cláudio Márcio||
 |Eryck Kawa||
 |Felipe Holanda||
-|Wesley Coutinho||
+|Wesley Coutinho|[Correção de interação com o menu](https://github.com/ES2-UFPI/SwordAndPan/pull/46)|
