@@ -110,7 +110,7 @@
 | #9 Armazenamento de Ingredientes      |Permitir que os jogadores armazenem ingredientes na taverna.                                              |     [#34]( https://github.com/ES2-UFPI/SwordAndPan/issues/34)   | 3  |   [Cláudio Márcio](https://github.com/marcio-leal)          |       &#9745;     |
 
 |Sprint Review 2|
-|-----------|---------|
+|-----------|---------|---------|
 |Cláudio Márcio|Desenvolveu o sistema de inventário, especificamente as partes lógicas.| 1 |
 |Eryck Kawa|Implementou a parte de Sistema de Dano, parte do ambiente da taverna, e avatar do player. | 1,3 |
 |Felipe Holanda|Criou parte do ambiente da torre.| 0,7 |
