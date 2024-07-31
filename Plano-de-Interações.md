@@ -109,9 +109,9 @@
 | #22 Implementação Inicial do Ambiente da Taverna      | Implementação básica do ambiente da taverna.                                              |     [#37]( https://github.com/ES2-UFPI/SwordAndPan/issues/37)   | 8  |   [Felipe Holanda](https://github.com/WhityWolf)           |       &#9745;     |
 | #9 Armazenamento de Ingredientes      |Permitir que os jogadores armazenem ingredientes na taverna.                                              |     [#34]( https://github.com/ES2-UFPI/SwordAndPan/issues/34)   | 3  |   [Cláudio Márcio](https://github.com/marcio-leal)          |       &#9745;     |
 
-|Refactoring|
+|Sprint Review 2|
 |-----------|---------|
-|Cláudio Márcio|||
-|Eryck Kawa||
-|Felipe Holanda||
-|Wesley Coutinho|[Correção de interação com o menu](https://github.com/ES2-UFPI/SwordAndPan/pull/46)|
+|Cláudio Márcio|Desenvolveu o sistema de inventário, especificamente as partes lógicas|1|
+|Eryck Kawa|Implementou a parte de Sistema de Dano, parte do ambiente da taverna, e avatar do player.|1,3|
+|Felipe Holanda|Criou parte do ambiente da torre.|0,7|
+|Wesley Coutinho|Grande parte do desenvolvimento do sistema de inventário |1|
