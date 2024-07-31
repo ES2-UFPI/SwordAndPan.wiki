@@ -108,3 +108,5 @@
 | #15 Interface de Gerenciamento de Inventário     | Criar uma interface para os jogadores visualizarem e gerenciarem os itens coletados.                                              |    [#36]( https://github.com/ES2-UFPI/SwordAndPan/issues/36)    | 8     |  [Wesley Coutinho](https://github.com/sousaawesley)          |       &#9745;     |
 | #22 Implementação Inicial do Ambiente da Taverna      | Implementação básica do ambiente da taverna.                                              |     [#37]( https://github.com/ES2-UFPI/SwordAndPan/issues/37)   | 8  |   [Felipe Holanda](https://github.com/WhityWolf)           |       &#9745;     |
 | #9 Armazenamento de Ingredientes      |Permitir que os jogadores armazenem ingredientes na taverna.                                              |     [#34]( https://github.com/ES2-UFPI/SwordAndPan/issues/34)   | 3  |   [Cláudio Márcio](https://github.com/marcio-leal)          |       &#9745;     |
+
+
