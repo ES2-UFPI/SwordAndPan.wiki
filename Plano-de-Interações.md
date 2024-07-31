@@ -110,6 +110,7 @@
 | #9 Armazenamento de Ingredientes      |Permitir que os jogadores armazenem ingredientes na taverna.                                              |     [#34]( https://github.com/ES2-UFPI/SwordAndPan/issues/34)   | 3  |   [Cláudio Márcio](https://github.com/marcio-leal)          |       &#9745;     |
 
 |Refactoring|
+|-----------|
 |Cláudio Márcio||
 |Eryck Kawa||
 |Felipe Holanda||
