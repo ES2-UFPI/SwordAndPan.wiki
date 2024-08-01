@@ -147,7 +147,7 @@
 |----------------------|-----------|
 | Data de Início       | 01/08/2024 |
 | Data de Término      | 08/08/2024 |
-| Total de Pontos      | 58 |
+| Total de Pontos      | 70 |
 | Duração              | 7 Dias |
 | Líder                | [Felipe Holanda](https://github.com/WhityWolf) |
 
