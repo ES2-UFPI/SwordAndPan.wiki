@@ -139,7 +139,7 @@
 - Implementação Inicial do Ambiente da Taverna: Implementação básica do ambiente da taverna
 - Armazenamento de Ingredientes: Permitir que os jogadores armazenem ingredientes na taverna.
 
-# 1ª Iteração
+# 3ª Iteração
 
 ## Informações do Sprint
 
@@ -164,10 +164,16 @@
 
 | Backlog Item                      | Atividade                                                                                   | Issues | Pontos | Responsável | Finalizada |
 |-----------------------------------|---------------------------------------------------------------------------------------------|--------|--------|-------------|------------|
-| #8 Implementação da câmera principal | Implementar e testar a visão principal do jogo                                              | [#3](https://github.com/ES2-UFPI/SwordAndPan/issues/3)       | 2      |  [Eryck Kawã](https://github.com/EryckKawa)        |      &#9745;     |
-| #4 Movimento do Personagem           | Permitir que o jogador mova o personagem para cima, baixo, esquerda, direita e diagonais.   |  [#4](https://github.com/ES2-UFPI/SwordAndPan/issues/4)      | 3      |  [Eryck Kawã](https://github.com/EryckKawa), [Felipe Holanda](https://github.com/WhityWolf)          |    &#9745;      |
-| #6 Sistema de Colisão                | Desenvolver um sistema de colisão básico para evitar que o personagem atravesse obstáculos. |   [#5](https://github.com/ES2-UFPI/SwordAndPan/issues/5)     | 8      |   [Eryck Kawã](https://github.com/EryckKawa)      |     &#9745;       |
-| #5 Interagir com Objetos             | Implementar a capacidade do jogador interagir com objetos no ambiente do jogo.              |   [#6](https://github.com/ES2-UFPI/SwordAndPan/issues/6)     | 13     |  [Eryck Kawã](https://github.com/EryckKawa), [Cláudio Márcio](https://github.com/marcio-leal)       |      &#9745;      |
-| #15 Gerar modelos 3D do Player     | Criar e modelar o personagem jogável (Player).                                              |   [#7](https://github.com/ES2-UFPI/SwordAndPan/issues/7)     | 13     |   [Wesley Coutinho](https://github.com/sousaawesley)          |       &#9745;     |
-| #1 Implementação Inicial do Ambiente da Torre      | Permitir que os jogadores explorem os andares da torre                                              |   [#12](https://github.com/ES2-UFPI/SwordAndPan/issues/12)     | 8  |   [Eryck Kawã](https://github.com/EryckKawa), [Felipe Holanda](https://github.com/WhityWolf)           |       &#9745;     |
-
+| Modelos básicos de outras cenas | Criar modelo básico de cenas e ambientes para serem customizáveis | [#52](https://github.com/ES2-UFPI/SwordAndPan/issues/52) | 8 |  [Eryck Kawã](https://github.com/EryckKawa) | &#9745; |
+| Implementar Prefab de Inimigo com Lógica de Combate | Desenvolver um prefab de inimigo que possa ser instanciado na cena |  [#53](https://github.com/ES2-UFPI/SwordAndPan/issues/53) | 3 | [Eryck Kawã](https://github.com/EryckKawa) | &#9745; |
+| Implementar NPC Interativo com Sistema de Diálogo | Desenvolver um prefab de NPC que permita ao jogador interagir e conversar | [#54](https://github.com/ES2-UFPI/SwordAndPan/issues/54) | 5 | [Eryck Kawã](https://github.com/EryckKawa) | &#9745; |
+| Desenvolver Tela de Menu Principal | Criar uma tela de Menu Principal para o jogo | [#56](https://github.com/ES2-UFPI/SwordAndPan/issues/56) | 8 | [Eryck Kawã](https://github.com/EryckKawa) | &#9745; |
+| Implementar Sistema de Pedidos do NPC Baseado nos Pratos do Bar | Desenvolver um sistema de pedidos para NPCs que permita ao jogador interagir e fazer pedidos baseados nos pratos disponíveis no bar | [#58](https://github.com/ES2-UFPI/SwordAndPan/issues/58) | 5 | [Eryck Kawã](https://github.com/EryckKawa) | &#9745; |
+| Implementar Sistema de Preparação de Pratos na Taverna | Desenvolver um sistema que permita aos jogadores prepararem pratos na taverna utilizando ingredientes coletados durante o jogo | [#60](https://github.com/ES2-UFPI/SwordAndPan/issues/60) | 8 | [Eryck Kawã](https://github.com/EryckKawa) | &#9745; |
+| Implementar Sistema de Entrega de Pedidos na Taverna | Desenvolver um sistema que permita aos jogadores entregarem pedidos feitos pelos clientes na taverna | [#62](https://github.com/ES2-UFPI/SwordAndPan/issues/62) | 3 | [Eryck Kawã](https://github.com/EryckKawa) | &#9745; |
+| Implementar Efeitos de Pós-Processamento Visual Avançados | Desenvolver e integrar efeitos visuais avançados para melhorar a qualidade estética do jogo | [#63](https://github.com/ES2-UFPI/SwordAndPan/issues/63) | 3 | [Eryck Kawã](https://github.com/EryckKawa) | &#9745; |
+| Implementação dos Padrões de Projeto | Implementar Padrões de Projeto no código do jogo | [#64](https://github.com/ES2-UFPI/SwordAndPan/issues/64) | 3 | [Eryck Kawã](https://github.com/EryckKawa) | &#9745; |
+| Refactoring | Refactoring | [#55](https://github.com/ES2-UFPI/SwordAndPan/issues/55) | 3 | [Felipe Holanda](https://github.com/WhityWolf) | &#9745; |
+| Refactoring | Refactoring | [#57](https://github.com/ES2-UFPI/SwordAndPan/issues/57) | 3 | [Eryck Kawã](https://github.com/EryckKawa) | &#9745; |
+| Refactoring | Refactoring | [#59](https://github.com/ES2-UFPI/SwordAndPan/issues/59) | 3 | [Cláudio Márcio](https://github.com/marcio-leal) | &#9745; |
+| Refactoring | Refactoring | [#61](https://github.com/ES2-UFPI/SwordAndPan/issues/61) | 3 | [Wesley Coutinho](https://github.com/sousaawesley) | &#9745; |
