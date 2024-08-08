@@ -186,6 +186,15 @@
 | Criação de Teste - Cláudio | Criação de Teste | [#67](https://github.com/ES2-UFPI/SwordAndPan/issues/67) | 3 | [Cláudio Márcio](https://github.com/marcio-leal) | &#9744; |
 | Criação de Teste - InventoryItemController e ItemController | Criação de Teste dos Scripts InventoryItemController e ItemController  | [#68](https://github.com/ES2-UFPI/SwordAndPan/issues/68) | 3 | [Wesley Coutinho](https://github.com/sousaawesley) | &#9745; |
 
+## Avaliação do Desempenho
+
+| Nome            | Atividades implementadas     |  Atividades não implementadas | Pontuação  |
+|----------------------|-----------|-----------|-----------|
+| Eryck Kawã | Teste, Refactoring, Modelos Básicos de outras cenas, Prefab de inimigo com lógica de combate, NPC com sistema de diálogo, Menu Principal e Padrões de Projeto | Nenhuma | 1.7 |
+| Felipe Holanda | Teste e Refactoring | Nenhuma | 0.9 |
+| Cláudio Márcio | Refactoring | Teste | 0.7 |
+| Wesley Coutinho | Teste | Refactoring | 0.7 |
+
 ## Sprint Review
 
 ### Planejado
