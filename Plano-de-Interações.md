@@ -181,5 +181,5 @@
 | Testes |
 | Criação de Teste - PlayerStats | Implementar funções de testes que alteram os atributos do Player | [#65](https://github.com/ES2-UFPI/SwordAndPan/issues/65) | 3 | [Eryck Kawã](https://github.com/EryckKawa) | &#9745; |
 | Criação de Teste - Player | Criação de Teste do Script Player.cs | [#66](https://github.com/ES2-UFPI/SwordAndPan/issues/66) | 3 | [Felipe Holanda](https://github.com/WhityWolf) | &#9745; |
-| Criação de Teste | Criação de Teste | [#67](https://github.com/ES2-UFPI/SwordAndPan/issues/67) | 3 | [Cláudio Márcio](https://github.com/marcio-leal) | &#9744; |
+| Criação de Teste - Cláudio | Criação de Teste | [#67](https://github.com/ES2-UFPI/SwordAndPan/issues/67) | 3 | [Cláudio Márcio](https://github.com/marcio-leal) | &#9744; |
 | Criação de Teste - InventoryItemController e ItemController | Criação de Teste dos Scripts InventoryItemController e ItemController  | [#68](https://github.com/ES2-UFPI/SwordAndPan/issues/68) | 3 | [Wesley Coutinho](https://github.com/sousaawesley) | &#9745; |
