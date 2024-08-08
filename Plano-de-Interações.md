@@ -200,7 +200,7 @@
 - Implementação dos Padrões de Projeto
 - Refactoring - Player.cs
 - Refactoring - Enemy.cs
-- Refactoring - Cláudio
+- Refactoring - PlayerController.cs
 - Refactoring - Wesley
 - Criação de Teste - PlayerStats
 - Criação de Teste - Player
@@ -214,9 +214,9 @@
 - Implementar NPC Interativo com Sistema de Diálogo
 - Desenvolver Tela de Menu Principal
 - Implementação dos Padrões de Projeto
-- Refactoring - PlayerController.cs (Cláudio)
 - Refactoring - Player.cs (Felipe)
 - Refactoring - Enemy.cs (Eryck)
+- Refactoring - PlayerController.cs (Cláudio)
 - Criação de Teste - PlayerStats (Eryck)
 - Criação de Teste - Player (Felipe)
 - Criação de Teste - InventoryItemController e ItemController (Wesley)
