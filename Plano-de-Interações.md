@@ -214,6 +214,7 @@
 - Implementar NPC Interativo com Sistema de Diálogo
 - Desenvolver Tela de Menu Principal
 - Implementação dos Padrões de Projeto
+- Refactoring - PlayerController.cs (Cláudio)
 - Refactoring - Player.cs (Felipe)
 - Refactoring - Enemy.cs (Eryck)
 - Criação de Teste - PlayerStats (Eryck)
