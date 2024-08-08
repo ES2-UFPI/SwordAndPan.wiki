@@ -172,7 +172,8 @@
 | Implementar Sistema de Preparação de Pratos na Taverna | Desenvolver um sistema que permita aos jogadores prepararem pratos na taverna utilizando ingredientes coletados durante o jogo | [#60](https://github.com/ES2-UFPI/SwordAndPan/issues/60) | 13 | [Eryck Kawã](https://github.com/EryckKawa) | &#9744; |
 | Implementar Sistema de Entrega de Pedidos na Taverna | Desenvolver um sistema que permita aos jogadores entregarem pedidos feitos pelos clientes na taverna | [#62](https://github.com/ES2-UFPI/SwordAndPan/issues/62) | 8 | [Eryck Kawã](https://github.com/EryckKawa) | &#9744; |
 | Implementar Efeitos de Pós-Processamento Visual Avançados | Desenvolver e integrar efeitos visuais avançados para melhorar a qualidade estética do jogo | [#63](https://github.com/ES2-UFPI/SwordAndPan/issues/63) | 3 | [Eryck Kawã](https://github.com/EryckKawa) | &#9744; |
-| Implementação dos Padrões de Projeto | Implementar Padrões de Projeto no código do jogo | [#64](https://github.com/ES2-UFPI/SwordAndPan/issues/64) | 3 | [Eryck Kawã](https://github.com/EryckKawa) | &#9745; |
+| Padrões de Projeto |
+| Implementação dos Padrões de Projeto | Implementar Padrões de Projeto no código do jogo - Padrões de Projeto Implementados: Singleton (Já havia sido implementado antes) e Observer (Implementado nessa Sprint) | [#64](https://github.com/ES2-UFPI/SwordAndPan/issues/64) | 3 | [Eryck Kawã](https://github.com/EryckKawa) | &#9745; |
 | Refactoring |
 | Refactoring - Player.cs | Refactoring do script Player.cs | [#55](https://github.com/ES2-UFPI/SwordAndPan/issues/55) | 3 | [Felipe Holanda](https://github.com/WhityWolf) | &#9745; |
 | Refactoring - Enemy.cs | Refactoring do script Enemy.cs | [#57](https://github.com/ES2-UFPI/SwordAndPan/issues/57) | 3 | [Eryck Kawã](https://github.com/EryckKawa) | &#9745; |
