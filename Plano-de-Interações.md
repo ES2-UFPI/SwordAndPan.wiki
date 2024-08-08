@@ -4,6 +4,7 @@
 |------------|--------|------------------------------------------------|---------------|
 | 13/05/2024 | 0.1    | [Sprint 1: Planejamento](https://github.com/ES2-UFPI/SwordAndPan/wiki/Plano-de-Intera%C3%A7%C3%B5es#1%C2%AA-itera%C3%A7%C3%A3o)                         | [Eryck Kawã](https://github.com/EryckKawa) |
 | 11/06/2024 | 0.2    | [Sprint 2: Planejamento](https://github.com/ES2-UFPI/SwordAndPan/wiki/Plano-de-Intera%C3%A7%C3%B5es#2%C2%AA-itera%C3%A7%C3%A3o)                         | [Cláudio Márcio](https://github.com/marcio-leal) |
+| 08/08/2024 | 0.3    | [Sprint 3: Planejamento](https://github.com/ES2-UFPI/SwordAndPan/wiki/Plano-de-Intera%C3%A7%C3%B5es#3%C2%AA-itera%C3%A7%C3%A3o)                         | [Felipe Holanda](https://github.com/WhityWolf) |
 
 # 1ª Iteração
 
