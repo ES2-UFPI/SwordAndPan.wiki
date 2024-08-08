@@ -173,8 +173,8 @@
 | Implementar Sistema de Entrega de Pedidos na Taverna | Desenvolver um sistema que permita aos jogadores entregarem pedidos feitos pelos clientes na taverna | [#62](https://github.com/ES2-UFPI/SwordAndPan/issues/62) | 8 | [Eryck Kawã](https://github.com/EryckKawa) | &#9744; |
 | Implementar Efeitos de Pós-Processamento Visual Avançados | Desenvolver e integrar efeitos visuais avançados para melhorar a qualidade estética do jogo | [#63](https://github.com/ES2-UFPI/SwordAndPan/issues/63) | 3 | [Eryck Kawã](https://github.com/EryckKawa) | &#9744; |
 | Implementação dos Padrões de Projeto | Implementar Padrões de Projeto no código do jogo | [#64](https://github.com/ES2-UFPI/SwordAndPan/issues/64) | 3 | [Eryck Kawã](https://github.com/EryckKawa) | &#9745; |
-| Refactoring - Player.cs | Refactoring do script Player.cs. | [#55](https://github.com/ES2-UFPI/SwordAndPan/issues/55) | 3 | [Felipe Holanda](https://github.com/WhityWolf) | &#9745; |
-| Refactoring - Enemy.cs | Refactoring | [#57](https://github.com/ES2-UFPI/SwordAndPan/issues/57) | 3 | [Eryck Kawã](https://github.com/EryckKawa) | &#9745; |
+| Refactoring - Player.cs | Refactoring do script Player.cs | [#55](https://github.com/ES2-UFPI/SwordAndPan/issues/55) | 3 | [Felipe Holanda](https://github.com/WhityWolf) | &#9745; |
+| Refactoring - Enemy.cs | Refactoring do script Enemy.cs | [#57](https://github.com/ES2-UFPI/SwordAndPan/issues/57) | 3 | [Eryck Kawã](https://github.com/EryckKawa) | &#9745; |
 | Refactoring - Cláudio | Refactoring | [#59](https://github.com/ES2-UFPI/SwordAndPan/issues/59) | 3 | [Cláudio Márcio](https://github.com/marcio-leal) | &#9744; |
 | Refactoring - Wesley | Refactoring | [#61](https://github.com/ES2-UFPI/SwordAndPan/issues/61) | 3 | [Wesley Coutinho](https://github.com/sousaawesley) | &#9744; |
 | Criação de Teste - PlayerStats | Implementar funções de testes que alteram os atributos do Player | [#65](https://github.com/ES2-UFPI/SwordAndPan/issues/65) | 3 | [Eryck Kawã](https://github.com/EryckKawa) | &#9745; |
