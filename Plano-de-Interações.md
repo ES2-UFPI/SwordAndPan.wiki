@@ -185,3 +185,37 @@
 | Criação de Teste - Player | Criação de Teste do Script Player.cs | [#66](https://github.com/ES2-UFPI/SwordAndPan/issues/66) | 3 | [Felipe Holanda](https://github.com/WhityWolf) | &#9745; |
 | Criação de Teste - Cláudio | Criação de Teste | [#67](https://github.com/ES2-UFPI/SwordAndPan/issues/67) | 3 | [Cláudio Márcio](https://github.com/marcio-leal) | &#9744; |
 | Criação de Teste - InventoryItemController e ItemController | Criação de Teste dos Scripts InventoryItemController e ItemController  | [#68](https://github.com/ES2-UFPI/SwordAndPan/issues/68) | 3 | [Wesley Coutinho](https://github.com/sousaawesley) | &#9745; |
+
+## Sprint Review
+
+### Planejado
+- Modelos básicos de outras cenas
+- Implementar Prefab de Inimigo com Lógica de Combate
+- Implementar NPC Interativo com Sistema de Diálogo
+- Desenvolver Tela de Menu Principal
+- Implementar Sistema de Pedidos do NPC Baseado nos Pratos do Bar
+- Implementar Sistema de Preparação de Pratos na Taverna
+- Implementar Sistema de Entrega de Pedidos na Taverna
+- Implementar Efeitos de Pós-Processamento Visual Avançados
+- Implementação dos Padrões de Projeto
+- Refactoring - Player.cs
+- Refactoring - Enemy.cs
+- Refactoring - Cláudio
+- Refactoring - Wesley
+- Criação de Teste - PlayerStats
+- Criação de Teste - Player
+- Criação de Teste - Cláudio
+- Criação de Teste - InventoryItemController e ItemController
+
+### Implementado
+
+- Modelos básicos de outras cenas
+- Implementar Prefab de Inimigo com Lógica de Combate
+- Implementar NPC Interativo com Sistema de Diálogo
+- Desenvolver Tela de Menu Principal
+- Implementação dos Padrões de Projeto
+- Refactoring - Player.cs
+- Refactoring - Enemy.cs
+- Criação de Teste - PlayerStats
+- Criação de Teste - Player
+- Criação de Teste - InventoryItemController e ItemController
