@@ -214,8 +214,8 @@
 - Implementar NPC Interativo com Sistema de Diálogo
 - Desenvolver Tela de Menu Principal
 - Implementação dos Padrões de Projeto
-- Refactoring - Player.cs
-- Refactoring - Enemy.cs
-- Criação de Teste - PlayerStats
-- Criação de Teste - Player
-- Criação de Teste - InventoryItemController e ItemController
+- Refactoring - Player.cs (Felipe)
+- Refactoring - Enemy.cs (Eryck)
+- Criação de Teste - PlayerStats (Eryck)
+- Criação de Teste - Player (Felipe)
+- Criação de Teste - InventoryItemController e ItemController (Wesley)
